@@ -1044,6 +1044,9 @@ message Card {
   optional Puzzle puzzle = 53;
 
   optional EventGraphic event_graphic = 54;
+  
+  /** A promotional sticker that can optionally be displayed on the card. */
+  optional PromoSticker promo_sticker = 55;
 }
 
 enum NavCardType {
