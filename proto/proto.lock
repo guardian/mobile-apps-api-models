@@ -2463,6 +2463,12 @@
                 "name": "event_graphic",
                 "type": "EventGraphic",
                 "optional": true
+              },
+              {
+                "id": 55,
+                "name": "promo_sticker",
+                "type": "PromoSticker",
+                "optional": true
               }
             ],
             "reserved_ids": [
@@ -2760,6 +2766,26 @@
                 "id": 2,
                 "name": "web_title",
                 "type": "string"
+              }
+            ]
+          },
+          {
+            "name": "PromoSticker",
+            "fields": [
+              {
+                "id": 1,
+                "name": "text",
+                "type": "string"
+              },
+              {
+                "id": 2,
+                "name": "palette_light",
+                "type": "Palette"
+              },
+              {
+                "id": 3,
+                "name": "palette_dark",
+                "type": "Palette"
               }
             ]
           },

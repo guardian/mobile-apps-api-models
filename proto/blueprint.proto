@@ -1044,6 +1044,9 @@ message Card {
   optional Puzzle puzzle = 53;
 
   optional EventGraphic event_graphic = 54;
+  
+  /** A promotional sticker that can optionally be displayed on the card. */
+  optional PromoSticker promo_sticker = 55;
 }
 
 enum NavCardType {
@@ -1269,6 +1272,17 @@ message BasicTag {
   string web_title = 2;
 }
 
+/** A promotional sticker that can optionally be displayed on cards. */
+message PromoSticker {
+  /** Text to display in the promo sticker. */
+  string text = 1;
+
+  /** The color palette to use for the light theme. */
+  Palette palette_light = 2;
+
+  /** The color palette to use for the dark theme. */
+  Palette palette_dark = 3;
+}
 /************************* FOOTBALL *************************/
 
 
