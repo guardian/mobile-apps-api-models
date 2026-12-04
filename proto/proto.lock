@@ -385,6 +385,22 @@
               {
                 "name": "PUZZLE_TYPES_FILMREVEAL",
                 "integer": 17
+              },
+              {
+                "name": "PUZZLE_TYPES_CROSSWORD_MAXI",
+                "integer": 18
+              },
+              {
+                "name": "PUZZLE_TYPES_COLOURCONNECT",
+                "integer": 19
+              },
+              {
+                "name": "PUZZLE_TYPES_WORDBOX",
+                "integer": 20
+              },
+              {
+                "name": "PUZZLE_TYPES_IMPOSTERS",
+                "integer": 21
               }
             ]
           },
