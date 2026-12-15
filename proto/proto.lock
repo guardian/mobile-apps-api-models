@@ -401,6 +401,10 @@
               {
                 "name": "PUZZLE_TYPES_IMPOSTERS",
                 "integer": 21
+              },
+              {
+                "name": "PUZZLE_TYPES_BOXR",
+                "integer": 22
               }
             ]
           },
