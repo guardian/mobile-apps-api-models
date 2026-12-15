@@ -1051,6 +1051,9 @@ message Card {
   
   /** A promotional sticker that can optionally be displayed on the card. */
   optional PromoSticker promo_sticker = 55;
+
+  /** A subnav that can optionally be displayed on the card. */
+  optional string custom_subnav_id = 56;
 }
 
 enum NavCardType {
