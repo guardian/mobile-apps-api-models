@@ -2489,6 +2489,12 @@
                 "name": "promo_sticker",
                 "type": "PromoSticker",
                 "optional": true
+              },
+              {
+                "id": 56,
+                "name": "custom_subnav_id",
+                "type": "string",
+                "optional": true
               }
             ],
             "reserved_ids": [
